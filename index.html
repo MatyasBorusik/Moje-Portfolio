@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-900 text-gray-100 overflow-x-hidden scroll-smooth min-h-screen flex flex-col">
+    <!-- Animated background -->
+    <div class="fixed inset-0 z-0 opacity-20">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-purple-500 blob"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-indigo-500 blob" style="animation-delay: -4s;"></div>
+        <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-pink-500 blob" style="animation-delay: -2s;"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full glass z-50 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="text-3xl font-bold text-gradient">MB</div>
+                <div class="hidden md:flex space-x-8 text-2xl">
+                    <a href="#home" class="relative group py-2">
+                        <span class="text-white hover:text-purple-400 transition">Domů</span>
+                        <span
+                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#about" class="relative group py-2">
+                        <span class="text-white hover:text-purple-400 transition">O mně</span>
+                        <span
+                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#skills" class="relative group py-2">
+                        <span class="text-white hover:text-purple-400 transition">Dovednosti</span>
+                        <span
+                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#projects" class="relative group py-2">
+                        <span class="text-white hover:text-purple-400 transition">Projekty</span>
+                        <span
+                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#kontakt" class="relative group py-2">
+                        <span class="text-white hover:text-purple-400 transition">Kontakt</span>
+                        <span
+                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                </div>
+                <button id="mobileToggle" class="md:hidden text-white p-2 rounded-md" aria-label="Otevřít menu">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden glass mobile-menu-fancy">
+            <a href="#home" class="menu-fancy-item block px-6 py-4 text-lg text-white hover:bg-purple-600/20 transition" style="--i:0">Domů</a>
+            <div class="menu-fancy-divider"></div>
+            <a href="#about" class="menu-fancy-item block px-6 py-4 text-lg text-white hover:bg-indigo-600/20 transition" style="--i:1">O mně</a>
+            <div class="menu-fancy-divider"></div>
+            <a href="#skills" class="menu-fancy-item block px-6 py-4 text-lg text-white hover:bg-pink-600/20 transition" style="--i:2">Dovednosti</a>
+            <div class="menu-fancy-divider"></div>
+            <a href="#projects" class="menu-fancy-item block px-6 py-4 text-lg text-white hover:bg-blue-600/20 transition" style="--i:3">Projekty</a>
+            <div class="menu-fancy-divider"></div>
+            <a href="#kontakt" class="menu-fancy-item block px-6 py-4 text-lg text-white hover:bg-yellow-600/20 transition" style="--i:4">Kontakt</a>
+        </div>
+    </nav>
+
+    <main class="flex-1">
+
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+            <div
+                class="absolute inset-0 bg-gradient-to-br from-purple-900/50 via-gray-900 to-indigo-900/50 animate-gradient">
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+                <div class="text-center">
+                    <div class="inline-block mb-8 animate-float">
+                        <div
+                            class="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 animate-glow flex items-center justify-center text-5xl font-bold">
+                            MB
+                        </div>
+                    </div>
+                    <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold mb-6 animate-fadeInUp">
+                        <span class="block text-white">Ahoj, jsem</span>
+                        <span class="block text-gradient text-6xl sm:text-7xl md:text-8xl">Matyáš Borusík</span>
+                    </h1>
+                    <div class="flex flex-wrap justify-center gap-4 text-xl sm:text-2xl mb-8 text-purple-300">
+                        <span class="px-4 py-2 glass rounded-full">Frontend Developer</span>
+                        <span class="px-4 py-2 glass rounded-full">HTML,TailwindCss and JS Specialist</span>
+                        <span class="px-4 py-2 glass rounded-full">UI/UX Enthusiast</span>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-4 mt-12">
+                        <a href="#kontakt"
+                            class="group relative px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full font-semibold overflow-hidden">
+                            <span class="relative z-10">Kontaktujte mě</span>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-pink-600 to-purple-600 opacity-0 group-hover:opacity-100 transition-opacity">
+                            </div>
+                        </a>
+                        <a href="#projects"
+                            class="px-8 py-4 glass rounded-full font-semibold hover:bg-white/20 transition">
+                            Zobrazit práce
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 14l-7 7m0 0l-7-7m7 7V3">
+                    </path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="relative py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-bold text-center mb-4">
+                    <span class="text-gradient">O mně</span>
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto mb-16"></div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="relative">
+                        <div class="glass rounded-3xl p-8 card-3d">
+                            <div
+                                class="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl opacity-50 blur-xl">
+                            </div>
+                            <div
+                                class="absolute -bottom-4 -right-4 w-32 h-32 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl opacity-50 blur-xl">
+                            </div>
+                            <p class="text-xl text-gray-300 leading-relaxed mb-6 relative z-10">
+                                Jsem frontend vývojář s vášní pro vytváření krásných a funkčních webových aplikací.
+                                Specializuji se na moderní technologie jako TypeScript a Tailwind CSS.
+                            </p>
+                            <p class="text-xl text-gray-300 leading-relaxed relative z-10">
+                                Mým cílem je vytvářet intuitivní uživatelská rozhraní, která poskytují skvělou
+                                uživatelskou zkušenost na všech zařízeních.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glass rounded-2xl p-6 hover:bg-white/10 transition">
+                            <div class="text-4xl font-bold text-gradient mb-2">1+</div>
+                            <div class="text-gray-400 text-xl">Let zkušeností</div>
+                        </div>
+                        <div class="glass rounded-2xl p-6 hover:bg-white/10 transition">
+                            <div class="text-4xl font-bold text-gradient mb-2">15+</div>
+                            <div class="text-gray-400 text-xl">Projektů</div>
+                        </div>
+                        <div class="glass rounded-2xl p-6 hover:bg-white/10 transition">
+                            <div class="text-4xl font-bold text-gradient mb-2">5+</div>
+                            <div class="text-gray-400 text-xl">Spokojených klientů</div>
+                        </div>
+                        <div class="glass rounded-2xl p-6 hover:bg-white/10 transition">
+                            <div class="text-4xl font-bold text-gradient mb-2">100%</div>
+                            <div class="text-gray-400 text-xl">Oddanost</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="relative py-32 bg-gradient-to-b from-transparent via-purple-900/10 to-transparent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-bold text-center mb-4">
+                    <span class="text-gradient">Dovednosti</span>
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto mb-16"></div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <div
+                        class="group relative glass rounded-2xl p-8 hover:bg-white/10 transition-all duration-500 overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-pink-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform"></div>
+                            <h3 class="text-2xl font-bold text-gradient mb-3">CSS & Tailwind</h3>
+                            <p class="text-gray-400 text-lg mb-4">Moderní CSS, Flexbox, Grid a utility-first přístup s
+                                Tailwindem.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 bg-pink-500/20 rounded-full text-xs text-pink-300">Tailwind</span>
+                                <span class="px-3 py-1 bg-pink-500/20 rounded-full text-xs text-pink-300">CSS
+                                    Grid</span>
+                                <span
+                                    class="px-3 py-1 bg-pink-500/20 rounded-full text-xs text-pink-300">Animations</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group relative glass rounded-2xl p-8 hover:bg-white/10 transition-all duration-500 overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-indigo-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform"></div>
+                            <h3 class="text-2xl font-bold text-gradient mb-3">Responzivní Design</h3>
+                            <p class="text-gray-400 text-lg mb-4">Vytváření responzivních webů pro všechna zařízení.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 bg-indigo-500/20 rounded-full text-xs text-indigo-300">Mobile-first</span>
+                                <span class="px-3 py-1 bg-indigo-500/20 rounded-full text-xs text-indigo-300">PWA</span>
+                                <span
+                                    class="px-3 py-1 bg-indigo-500/20 rounded-full text-xs text-indigo-300">Adaptive</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group relative glass rounded-2xl p-8 hover:bg-white/10 transition-all duration-500 overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-yellow-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform"></div>
+                            <h3 class="text-2xl font-bold text-gradient mb-3">Performance</h3>
+                            <p class="text-gray-400 text-lg mb-4">Optimalizace rychlosti načítání a plynulosti aplikací.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 bg-yellow-500/20 rounded-full text-xs text-yellow-300">Lighthouse</span>
+                                <span class="px-3 py-1 bg-yellow-500/20 rounded-full text-xs text-yellow-300">Core Web
+                                    Vitals</span>
+                                <span class="px-3 py-1 bg-yellow-500/20 rounded-full text-xs text-yellow-300">Lazy
+                                    Loading</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="relative py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-bold text-center mb-4">
+                    <span class="text-gradient">Vybrané Projekty</span>
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto mb-16"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div
+                        class="group relative glass rounded-3xl overflow-hidden hover:bg-white/5 transition-all duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-purple-600/30 via-pink-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative h-64 overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center text-8xl opacity-"><img
+                                    src="images/obrazek-amaron.png" alt=""></div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex items-start justify-between mb-4">
+                                <h3 class="text-2xl font-bold text-white group-hover:text-gradient transition">Amaron
+                                </h3>
+                                <svg class="w-6 h-6 text-purple-400 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+
+                                    </path>
+                                </svg>
+                            </div>
+                            <p class="text-gray-400 text-lg mb-6">Moderní a přehledný online bazar pro pohodlný výběr
+                                fréz, soustruhů a mnoho dalšího.</p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span
+                                    class="px-4 py-2 bg-purple-500/20 rounded-full text-sm text-purple-300 border border-purple-500/30">HTML</span>
+                                <span
+                                    class="px-4 py-2 bg-purple-500/20 rounded-full text-sm text-purple-300 border border-purple-500/30">CSS</span>
+                                <span
+                                    class="px-4 py-2 bg-purple-500/20 rounded-full text-sm text-purple-300 border border-purple-500/30">Javascript</span>
+                            </div>
+                            <a href="http://127.0.0.1:5501/index.html"
+                                class="inline-flex items-center text-purple-400 hover:text-purple-300 font-semibold group relative z-10">
+                                Zobrazit projekt
+                                <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group relative glass rounded-3xl overflow-hidden hover:bg-white/5 transition-all duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-blue-600/30 via-cyan-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative h-64  overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center text-8xl"><img
+                                    src="images/obrazek-novohuman.png" alt=""></div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex items-start justify-between mb-4">
+                                <h3 class="text-2xl font-bold text-white group-hover:text-gradient transition">Novohuman
+                                </h3>
+                                <svg class="w-6 h-6 text-blue-400 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                    </path>
+                                </svg>
+                            </div>
+                            <p class="text-gray-400 text-lg mb-6">Interaktivní systém pro přehled nemovitostí. Data,
+                                ceny, stav a to vše přehledně.</p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span
+                                    class="px-4 py-2 bg-blue-500/20 rounded-full text-sm text-blue-300 border border-blue-500/30">HTML</span>
+                                <span
+                                    class="px-4 py-2 bg-blue-500/20 rounded-full text-sm text-blue-300 border border-blue-500/30">TailwindCss</span>
+                                <span
+                                    class="px-4 py-2 bg-blue-500/20 rounded-full text-sm text-blue-300 border border-blue-500/30">Javascript</span>
+                            </div>
+                            <a href="https://cebin.novohuman.cz/"
+                                class="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold group relative z-10">
+                                Zobrazit projekt
+                                <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="kontakt" tabindex="-1" class="z-40 glass border-t border-white/10 py-12">
+        <div class=" mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+
+                <!-- Logo -->
+                <div class="text-center md:text-left">
+                    <div class="text-3xl font-bold text-gradient mb-2">MB</div>
+                    <p class="text-gray-400">Frontend Developer</p>
+                </div>
+
+                <!-- Kontaktní informace -->
+                <div class="text-center space-y-3">
+                    <h3 class="text-xl font-bold text-white mb-4">Kontakt</h3>
+                    <a href="mailto:vas@email.cz"
+                        class="flex items-center justify-center gap-2 text-gray-300 hover:text-purple-400 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                        borumaty@gmail.com
+                    </a>
+                    <a href="tel:+420123456789"
+                        class="flex items-center justify-center gap-2 text-gray-300 hover:text-purple-400 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                            </path>
+                        </svg>
+                        +420 123 456 789
+                    </a>
+                </div>
+
+                <!-- Social Media -->
+                <div class="flex justify-center md:justify-end gap-4">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                        class="group glass w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition">
+                        <svg class="w-6 h-6 text-gray-300 group-hover:text-pink-400 transition" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                        class="group glass w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition">
+                        <svg class="w-6 h-6 text-gray-300 group-hover:text-blue-400 transition" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-8 pt-8 border-t border-white/10 text-center text-gray-400">
+                <p>&copy; 2024 Matyáš Borusík. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+<script src="js/script.js"></script>
+
+</html>
