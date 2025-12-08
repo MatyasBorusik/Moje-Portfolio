@@ -33,4 +33,34 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
     }
+
+    // Copy phone number and show temporary notification
+    const phoneLink = document.getElementById('copy-phone');
+    const phoneNotif = document.getElementById('phone-copy-notif');
+    if (phoneLink) {
+        phoneLink.addEventListener('click', async function (e) {
+            e.preventDefault();
+            const phone = phoneLink.dataset.phone || phoneLink.textContent.trim();
+            try {
+                await navigator.clipboard.writeText(phone);
+            } catch (err) {
+                const ta = document.createElement('textarea');
+                ta.value = phone;
+                ta.style.position = 'fixed';
+                ta.style.left = '-9999px';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+            }
+            if (phoneNotif) {
+                phoneNotif.classList.remove('opacity-0');
+                phoneNotif.classList.add('opacity-100');
+                setTimeout(() => {
+                    phoneNotif.classList.remove('opacity-100');
+                    phoneNotif.classList.add('opacity-0');
+                }, 1800);
+            }
+        });
+    }
 });

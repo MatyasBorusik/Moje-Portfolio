@@ -355,7 +355,7 @@
                 <!-- Kontaktní informace -->
                 <div class="text-center space-y-3">
                     <h3 class="text-xl font-bold text-white mb-4">Kontakt</h3>
-                    <a href="mailto:vas@email.cz"
+                    <a href="https://mail.google.com/"
                         class="flex items-center justify-center gap-2 text-gray-300 hover:text-purple-400 transition">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
@@ -363,7 +363,7 @@
                         </svg>
                         borumaty@gmail.com
                     </a>
-                    <a href="tel:+420123456789"
+                    <a id="copy-phone" href="tel:+420123456789" data-phone="+420 123 456 789"
                         class="flex items-center justify-center gap-2 text-gray-300 hover:text-purple-400 transition">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                             <path
@@ -372,6 +372,8 @@
                         </svg>
                         +420 123 456 789
                     </a>
+                    <span id="phone-copy-notif" class="ml-2 text-sm bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent opacity-0 transition-opacity duration-300 pointer-events-none"
+                        role="status" aria-live="polite">Tel. č. bylo zkopírováno</span>
                 </div>
 
                 <!-- Social Media -->
@@ -396,10 +398,9 @@
             </div>
 
             <!-- Copyright -->
-            <div class="mt-8 pt-8 border-t border-white/10 text-center text-gray-400">
+            <div class="mt-12 pt-8 border-t border-white/10 text-center text-gray-400">
                 <p>&copy; 2024 Matyáš Borusík. Všechna práva vyhrazena.</p>
-            </div>
-        </div>
+
     </footer>
 
 </body>
